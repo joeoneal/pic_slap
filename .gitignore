@@ -1,0 +1,7 @@
+# macOS
+.DS_Store
+
+# Runtime database and uploaded photos
+server/photos.db
+server/uploads/*
+!server/uploads/.gitkeep

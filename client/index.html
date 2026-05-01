@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhotoSlap</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📸 PhotoSlap</h1>
+        <div class="header-controls">
+            <form id="upload-form">
+                <label for="file-input">Select photo(s):</label>
+                <input type="file" id="file-input" name="file" accept="image/*" multiple required>
+                <button type="submit">Slap it!</button>
+            </form>
+            <button id="clear-desk-button" class="danger-button">Clear Desk</button>
+        </div>
+    </header>
+
+    <main>
+        <div id="photo-desk">
+            </div>
+    </main>
+    
+    <div class="instructions">
+        <p><strong>Drag</strong> to move. | <strong>Shift + Drag</strong> to rotate.</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
